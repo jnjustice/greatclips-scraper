@@ -1,0 +1,17 @@
+{
+  "name": "greatclips-offer-scraper",
+  "version": "1.0.0",
+  "description": "Scrapes Great Clips offers from their Sparkfly platform",
+  "main": "scraper.ts",
+  "scripts": {
+    "start": "bun run scraper.ts",
+    "dev": "bun --watch scraper.ts"
+  },
+  "dependencies": {
+    "jsdom": "^23.0.1"
+  },
+  "devDependencies": {
+    "@types/jsdom": "^21.1.6",
+    "bun-types": "latest"
+  }
+}
